@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+/*.bin
+/*.pe
+/*.o
+*.o
+*.obj
+
+# Images and large test outputs
+*.ppm
+*.png
+
+# QEMU/serial logs
+qemu_serial.log
+qemu_serial_*.log
+
+# Python virtualenv
+.venv/
+
+# Editor files
+.vscode/
+*.swp
+
+# OVMF/firmware blobs (large)
+tools/OVMF.fd
